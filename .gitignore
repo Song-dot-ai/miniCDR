@@ -1,0 +1,7 @@
+# 仅发布运行所需文件：README.md、.gitignore、run_demo.py、rules/antibody_cdr.py
+*
+!.gitignore
+!README.md
+!run_demo.py
+!rules/
+!rules/antibody_cdr.py
